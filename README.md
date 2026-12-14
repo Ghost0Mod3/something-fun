@@ -1,4 +1,4 @@
-# Discord IP Grabber
+# who is this?
 Grabs a targets IP address and sends it along with its information through a discord webhook.
 
 ## Legal Notice
